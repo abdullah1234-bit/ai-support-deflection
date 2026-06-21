@@ -119,3 +119,9 @@ That contrast — answering what it knows, handing off what it shouldn't touch �
 ## License
 
 MIT — use freely.
+## Video link that how agents work:
+
+https://www.loom.com/share/55616ff8a68e4a5894ddaaa7ba9b8a7d
+https://www.loom.com/share/24de2429fe0e4a77a6011e412710aaed
+
+
